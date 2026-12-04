@@ -13,9 +13,11 @@ Entry-level **software, data, AI, product and engineering** jobs in the United S
 
 ---
 
-### Browse by category
+### Jump to a category
 
-💻 **Software Engineering** &nbsp;·&nbsp; 🤖 **Data Science, AI & ML** &nbsp;·&nbsp; 📱 **Product Management** &nbsp;·&nbsp; 📈 **Quant & Finance** &nbsp;·&nbsp; 🔧 **Hardware Engineering** &nbsp;·&nbsp; 💼 **Other**
+| ⌨️ Software Engineering | 🧠 Data Science, AI & ML | 🧩 Product | 💵 Finance | 🗂️ Others |
+|:---:|:---:|:---:|:---:|:---:|
+| soon | soon | soon | soon | soon |
 
 ---
 
