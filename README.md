@@ -27,15 +27,6 @@ Entry-level **software, data, AI, product and engineering** jobs in the United S
 
 ---
 
-<div align="center">
-  <h3>📄 Applying to a lot of these?</h3>
-  <p>
-    <a href="https://lampzi.com/?utm_source=github&utm_medium=new-grad-us&utm_campaign=banner"><strong>Build an ATS-friendly resume on Lampzi, free</strong></a>
-  </p>
-  <p><sub><i>Clean LaTeX templates, no LaTeX needed. Import your current resume and download a PDF in minutes.</i></sub></p>
-</div>
-
----
 
 ### Legend
 
